@@ -47,8 +47,7 @@ let GLOBAL_FUNCTIONS: Data = {
   },
   checkSig: {
     code: 'bool checkSig(sig s, pubkey pk)',
-    codeDesc:
-      'Checks that transaction signature `s` is valid for the current transaction and matches with public key `pk`.',
+    codeDesc: 'Checks that transaction signature `s` is valid for the current transaction and matches with public key `pk`.',
   },
   checkMultiSig: {
     code: 'bool checkMultiSig(sig[] sigs, pubkey[] pks)',
@@ -81,13 +80,11 @@ let INSTANTIATIONS: Data = {
   },
   LockingBytecodeP2SH20: {
     code: 'new LockingBytecodeP2SH20(bytes20 scriptHash): bytes23',
-    codeDesc:
-      'Creates new P2SH20 locking bytecode for the script hash, where `scriptHash` is the hash160() of your script.',
+    codeDesc: 'Creates new P2SH20 locking bytecode for the script hash, where `scriptHash` is the hash160() of your script.',
   },
   LockingBytecodeP2SH32: {
     code: 'new LockingBytecodeP2SH32(bytes32 scriptHash): bytes35',
-    codeDesc:
-      'Creates new P2SH32 locking bytecode for the script hash, where `scriptHash` is the hash256() of your script.',
+    codeDesc: 'Creates new P2SH32 locking bytecode for the script hash, where `scriptHash` is the hash256() of your script.',
   },
   LockingBytecodeNullData: {
     code: 'new LockingBytecodeNullData(bytes[] chunks): bytes',
@@ -252,8 +249,7 @@ let INTROSPECTION: Data = {
   },
   'tx.inputs[].tokenCategory': {
     code: 'bytes tx.inputs[i].tokenCategory',
-    codeDesc:
-      'The token category (+ optional capability byte) of input `i`. Empty bytes if the input carries no tokens.',
+    codeDesc: 'The token category (+ optional capability byte) of input `i`. Empty bytes if the input carries no tokens.',
   },
   'tx.inputs[].nftCommitment': {
     code: 'bytes tx.inputs[i].nftCommitment',
@@ -273,8 +269,7 @@ let INTROSPECTION: Data = {
   },
   'tx.outputs[].tokenCategory': {
     code: 'bytes tx.outputs[i].tokenCategory',
-    codeDesc:
-      'The token category (+ optional capability byte) of output `i`. Empty bytes if the output carries no tokens.',
+    codeDesc: 'The token category (+ optional capability byte) of output `i`. Empty bytes if the output carries no tokens.',
   },
   'tx.outputs[].nftCommitment': {
     code: 'bytes tx.outputs[i].nftCommitment',

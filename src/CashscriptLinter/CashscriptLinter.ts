@@ -2,13 +2,7 @@ import { Diagnostic, DiagnosticSeverity, DiagnosticTag, Range } from 'vscode-lan
 import { SafeErrorListener } from './ErrorListeners';
 import type { CashScriptError, CashScriptWarning, Point } from 'cashc';
 import { gtr, intersects, ltr, satisfies } from 'semver';
-import {
-  collectImportGraph,
-  DocumentImport,
-  ImportStatement,
-  parseImportStatements,
-  SourceRange,
-} from '../ImportGraph';
+import { collectImportGraph, DocumentImport, ImportStatement, parseImportStatements, SourceRange } from '../ImportGraph';
 import { blankOutComments } from '../utils';
 
 type CashcModule = Pick<typeof import('cashc'), 'compileString'>;
