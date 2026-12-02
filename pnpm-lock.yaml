@@ -214,8 +214,8 @@ importers:
         specifier: ^7.8.0
         version: 7.8.0
       '@types/vscode':
-        specifier: ^1.83.0
-        version: 1.96.0
+        specifier: ~1.83.3
+        version: 1.83.3
       '@vscode/vsce':
         specifier: ^4.1.1
         version: 4.1.1
@@ -761,8 +761,8 @@ packages:
   '@types/semver@7.8.0':
     resolution: {integrity: sha512-1mAINjtQCXXeLkJ9ehXkwOcBpqtLxiVtKhpUf83DdRNdQKV0iXZpaHYqRr7nj+wvxuJzoAmAwXI+sCNMv1CzLQ==}
 
-  '@types/vscode@1.96.0':
-    resolution: {integrity: sha512-qvZbSZo+K4ZYmmDuaodMbAa67Pl6VDQzLKFka6rq+3WUTY4Kro7Bwoi0CuZLO/wema0ygcmpwow7zZfPJTs5jg==}
+  '@types/vscode@1.83.3':
+    resolution: {integrity: sha512-ZPp5+OQNYrCSFoT4jWOZKdcuXijj+JdN2BJNDhWH4pPbVL6PRQycG9NT8C4a94oul1tFMbkVbXXa9HasI7cLUg==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -1743,7 +1743,7 @@ snapshots:
 
   '@types/semver@7.8.0': {}
 
-  '@types/vscode@1.96.0': {}
+  '@types/vscode@1.83.3': {}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     optional: true
