@@ -27,6 +27,8 @@ The extension is bundled with [rolldown](https://rolldown.rs) (see `rolldown.con
 - `pnpm build` - bundle to `dist/` with sourcemaps
 - `pnpm watch` - rebuild on change (F5 starts this in the background, so edits are picked up by reloading the extension host window)
 - `pnpm typecheck` - typecheck with tsc (no output; bundling does not typecheck)
+- `pnpm lint` - lint with [oxlint](https://oxc.rs/docs/guide/usage/linter)
+- `pnpm format` / `pnpm format:check` - format, or check formatting, with [oxfmt](https://oxc.rs/docs/guide/usage/formatter)
 
 ---
 
