@@ -9,7 +9,7 @@ git clone https://github.com/CashScript/vscode-cashscript
 Install Dependencies
 
 ```
-cd vscode-cashscript && yarn
+cd vscode-cashscript && pnpm install
 ```
 
 Open the project in vscode.
@@ -24,9 +24,9 @@ Press F5 anywhere to start the test window, open the examples folder to test out
 
 The extension is bundled with [rolldown](https://rolldown.rs) (see `rolldown.config.mjs`): the client entry (`dist/extension.js`, CommonJS) and the language server (`dist/server.mjs`, ESM — required because `@bitauth/libauth` uses top-level await). The bundled `cashc` compiler versions are split into lazily loaded chunks, so only the compiler matching a document's pragma is loaded at runtime.
 
-- `yarn build` - bundle to `dist/` with sourcemaps
-- `yarn watch` - rebuild on change (F5 starts this in the background, so edits are picked up by reloading the extension host window)
-- `yarn typecheck` - typecheck with tsc (no output; bundling does not typecheck)
+- `pnpm build` - bundle to `dist/` with sourcemaps
+- `pnpm watch` - rebuild on change (F5 starts this in the background, so edits are picked up by reloading the extension host window)
+- `pnpm typecheck` - typecheck with tsc (no output; bundling does not typecheck)
 
 ---
 
@@ -65,7 +65,7 @@ The extension is bundled with [rolldown](https://rolldown.rs) (see `rolldown.con
 To publish the extension, we run the following command:
 
 ```
-yarn package
+pnpm package
 ```
 
 This bundles a minified production build (via the `vscode:prepublish` script) and creates a `cashscript-vscode-{version}.vsix` file in the root of the project.
