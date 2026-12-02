@@ -6,7 +6,7 @@ Clone the project
 git clone https://github.com/CashScript/vscode-cashscript
 ```
 
-Install Dependencies
+Install Dependencies (requires Node.js 22 or newer and [pnpm](https://pnpm.io))
 
 ```
 cd vscode-cashscript && pnpm install

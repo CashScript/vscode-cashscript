@@ -3,7 +3,5 @@
 minimumReleaseAge: 1440
 
 allowBuilds:
-  # vsce only uses these for signing and for storing a publish token (`vsce login`);
-  # `vsce package` and `vsce publish -p <token>` work without them.
+  # vsce only uses this for signing; `vsce package` and `vsce publish` work without it.
   '@vscode/vsce-sign': false
-  keytar: false
