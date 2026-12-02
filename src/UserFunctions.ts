@@ -31,8 +31,7 @@ export interface UserSymbols {
 }
 
 const FUNCTION_DEF_REGEX = /\bfunction\s+([A-Za-z]\w*)\s*\(([^)]*)\)\s*(?:returns\s*\(([^)]*)\))?/g;
-const CONSTANT_DEF_REGEX =
-  /\b(int|bool|string|pubkey|sig|datasig|byte|bytes\d*)\s+constant\s+([A-Za-z]\w*)\s*=\s*([^;]*);/g;
+const CONSTANT_DEF_REGEX = /\b(int|bool|string|pubkey|sig|datasig|byte|bytes\d*)\s+constant\s+([A-Za-z]\w*)\s*=\s*([^;]*);/g;
 
 /**
  * Collects the document's top-level functions and global constants, including those in

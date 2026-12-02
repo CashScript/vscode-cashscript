@@ -1,14 +1,20 @@
 {
   "name": "cashscript-vscode",
-  "publisher": "CashScript",
   "displayName": "CashScript VSCode",
-  "description": "Cashscript language support for Visual Studio Code",
   "version": "0.10.2",
-  "icon": "media/icon.png",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/CashScript/vscode-cashscript"
-  },
+  "description": "Cashscript language support for Visual Studio Code",
+  "categories": [
+    "Linters",
+    "Programming Languages",
+    "Snippets"
+  ],
+  "keywords": [
+    "bch",
+    "blockchain",
+    "cashscript",
+    "compiler",
+    "contract"
+  ],
   "bugs": {
     "url": "https://github.com/CashScript/vscode-cashscript/issues"
   },
@@ -16,25 +22,11 @@
     "CashScript",
     "Nathaniel Cherian"
   ],
-  "keywords": [
-    "cashscript",
-    "bch",
-    "blockchain",
-    "compiler",
-    "contract"
-  ],
-  "categories": [
-    "Programming Languages",
-    "Snippets",
-    "Linters"
-  ],
-  "engines": {
-    "vscode": "^1.83.0"
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CashScript/vscode-cashscript"
   },
-  "activationEvents": [
-    "onLanguage:cashscript"
-  ],
-  "main": "./dist/extension.js",
+  "publisher": "CashScript",
   "files": [
     "dist",
     "media/icon.png",
@@ -44,6 +36,7 @@
     "CHANGELOG.md",
     "LICENSE.md"
   ],
+  "main": "./dist/extension.js",
   "scripts": {
     "vscode:prepublish": "rm -rf dist && rolldown -c --environment MINIFY:true",
     "lint": "oxlint",
@@ -54,6 +47,26 @@
     "package": "vsce package --no-dependencies",
     "format": "oxfmt",
     "format:check": "oxfmt --check"
+  },
+  "dependencies": {
+    "cashc": "^0.14.0",
+    "cashc-012": "npm:cashc@^0.12.2",
+    "cashc-013": "npm:cashc@^0.13.3",
+    "semver": "^7.7.2",
+    "vscode-languageclient": "^7.0.0",
+    "vscode-languageserver": "^7.0.0",
+    "vscode-languageserver-textdocument": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^18.7.23",
+    "@types/semver": "^7",
+    "@types/vscode": "^1.83.0",
+    "@vscode/vsce": "^3.0.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "rolldown": "^1.2.2",
+    "typescript": "^7.0.2",
+    "vscode-test": "^1.6.1"
   },
   "contributes": {
     "languages": [
@@ -83,25 +96,12 @@
       }
     ]
   },
-  "dependencies": {
-    "cashc": "^0.14.0",
-    "cashc-012": "npm:cashc@^0.12.2",
-    "cashc-013": "npm:cashc@^0.13.3",
-    "semver": "^7.7.2",
-    "vscode-languageclient": "^7.0.0",
-    "vscode-languageserver": "^7.0.0",
-    "vscode-languageserver-textdocument": "^1.0.4"
-  },
-  "devDependencies": {
-    "@types/node": "^18.7.23",
-    "@types/semver": "^7",
-    "@types/vscode": "^1.83.0",
-    "@vscode/vsce": "^3.0.0",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
-    "rolldown": "^1.2.2",
-    "typescript": "^7.0.2",
-    "vscode-test": "^1.6.1"
+  "activationEvents": [
+    "onLanguage:cashscript"
+  ],
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.83.0"
   },
   "packageManager": "pnpm@12.25.1"
 }

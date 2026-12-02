@@ -390,8 +390,7 @@ export default class CashscriptCompletionProvider implements vscode.CompletionIt
       },
       {
         label: 'console.log',
-        detail:
-          'console.log(...args): Logs primitve data or variable values to debug console. Has no effect in production.',
+        detail: 'console.log(...args): Logs primitve data or variable values to debug console. Has no effect in production.',
         insertText: 'console.log',
         // insertTextFormat:2
       },
