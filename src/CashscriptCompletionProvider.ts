@@ -35,8 +35,8 @@ export default class CashscriptCompletionProvider implements vscode.CompletionIt
   text = '';
   offset = 0;
   currentIndex = 0;
-  doc: vscode.TextDocument;
-  pos: vscode.Position;
+  doc!: vscode.TextDocument;
+  pos!: vscode.Position;
 
   provideCompletionItems(
     document: vscode.TextDocument,
